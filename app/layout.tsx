@@ -1,36 +1,43 @@
-import type { Metadata } from 'next'
-import { Inter } from 'next/font/google'
-import './globals.css'
+import type { Metadata } from "next";
+import { Inter } from "next/font/google";
+import "./globals.css";
+import { Nav } from "@/components/Nav";
+import { Footer } from "@/components/Footer";
 
-const inter = Inter({ subsets: ['latin'] })
+const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: 'BIAS Writer - Write without distraction',
-  description: 'A professional markdown editor for novelists, journalists, students, and bloggers. Organize your thoughts. Focus on your words. Export anywhere.',
-  keywords: ['markdown editor', 'writing app', 'novel writing', 'screenwriting', 'distraction-free writing'],
-  authors: [{ name: 'BIAS LLC' }],
+  metadataBase: new URL("https://bias.pub"),
+  title: {
+    default: "BIAS Apps — Get it Write.",
+    template: "%s | BIAS",
+  },
+  description:
+    "Writing and study apps for Apple devices. Writer 2.0 and Study are in public beta. Script is coming soon for iPad and Mac.",
   openGraph: {
-    title: 'BIAS Writer - Write without distraction',
-    description: 'A professional markdown editor for novelists, journalists, students, and bloggers.',
-    url: 'https://www.bias.pub',
-    siteName: 'BIAS Writer',
-    type: 'website',
+    title: "BIAS Apps — Get it Write.",
+    description: "Writer, Study, and Script. Get it Write.",
+    url: "https://bias.pub",
+    siteName: "BIAS",
+    type: "website",
+    locale: "en_US",
   },
   twitter: {
-    card: 'summary_large_image',
-    title: 'BIAS Writer - Write without distraction',
-    description: 'A professional markdown editor for novelists, journalists, students, and bloggers.',
+    card: "summary_large_image",
+    title: "BIAS Apps — Get it Write.",
+    description: "Writer, Study, and Script. Get it Write.",
   },
-}
+  robots: { index: true, follow: true },
+};
 
-export default function RootLayout({
-  children,
-}: {
-  children: React.ReactNode
-}) {
+export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en">
-      <body className={inter.className}>{children}</body>
+      <body className={`${inter.className} min-h-screen flex flex-col`}>
+        <Nav />
+        <main className="flex-1">{children}</main>
+        <Footer />
+      </body>
     </html>
-  )
+  );
 }

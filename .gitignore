@@ -39,3 +39,11 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# promo codes — never commit these
+data/writer-codes.json
+data/script-codes.json
+data/study-codes.json
+
+# backup
+app.bak/
