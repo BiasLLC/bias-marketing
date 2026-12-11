@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { WriterCompatibility } from "@/components/WriterCompatibility";
 
 export const metadata: Metadata = {
   title: "Support",
@@ -11,6 +12,7 @@ export default function SupportPage() {
       <section className="pt-24 pb-24 stagger">
         <h1 className="text-4xl font-bold tracking-tight mb-4">Support</h1>
         <p className="text-lg text-[var(--bias-gray)] leading-relaxed max-w-2xl mb-8">Need help? Have feedback? We&rsquo;d love to hear from you.</p>
+        <div className="mb-10"><WriterCompatibility /></div>
         <div className="space-y-6 max-w-2xl">
           <div><h2 className="text-lg font-semibold mb-2">Purchases and privacy</h2><p className="text-[var(--bias-gray)]"><a href="/subscriptions" className="underline">Purchases, cancellation, and refunds</a> · <a href="/privacy-choices" className="underline">Privacy and data requests</a> · <a href="/terms" className="underline">Terms of Use</a> · <a href="/eula" className="underline">App license</a></p></div>
           <div>

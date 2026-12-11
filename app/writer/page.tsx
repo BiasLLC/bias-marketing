@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import { writerBeta } from "@/lib/products";
+import { WriterCompatibility } from "@/components/WriterCompatibility";
 import { WriterScreens } from "@/components/WriterScreens";
 
 export const metadata: Metadata = {
@@ -13,7 +14,7 @@ const faq = [
   ["Can I work offline?", "Downloaded documents stay available offline. Changes sync through iCloud Drive when it becomes available again. Files still waiting to download need a connection before you can open or search them. Writer offers a review screen when iCloud versions conflict."],
   ["What can I import and export?", "Import individual .md or .markdown files through Files, Open With, or Share, or import an eligible previous Writer library. Preview one document or the whole project, choose what to include, then print or export PDF, Markdown, HTML, or plain text. Quick Export makes a clean copy of the current document. Back Up Projects creates a ZIP of your original Markdown files. Whole-project folders and backup ZIPs cannot currently be imported directly."],
   ["What happens when I archive or delete?", "Archive keeps a document available to preview and restore later. Deleting an active or archived document permanently removes its file after confirmation. There is no in-app Trash or Undo for permanent deletion."],
-  ["Which devices can I use?", "Writer has a compact layout on iPhone and a wider split layout on iPad. The Mac version runs as a Designed for iPad app on supported Apple silicon Macs, with keyboard commands and right-click menus. Public Mac availability remains to be confirmed."],
+  ["Which devices can I use?", "Writer is designed and supported for iPhone and iPad. It is also available on Apple silicon Macs as a Designed for iPad app. See the compatibility section above for Mac typing limitations and the Sort-menu workaround."],
   ["How does the Pro trial work?", "Eligible Apple accounts can choose a 14-day introductory trial of the annual Writer Pro subscription. It starts when you confirm the subscription, not when you install Writer, and renews at the displayed annual price unless canceled. Final offers and eligibility are shown by Apple."],
 ];
 export default function WriterPage() {
@@ -23,7 +24,8 @@ export default function WriterPage() {
       <h1 className="text-5xl sm:text-7xl font-semibold tracking-tight leading-[1.04]">From novels<br />to notes.</h1>
       <p className="text-xl sm:text-2xl leading-relaxed mt-7 max-w-xl text-[var(--bias-gray)]">One workspace for your drafts, notes, and ideas. Organize with <span className="text-blue-600">#tags</span>. Keep writing.</p>
       <div className="flex flex-wrap gap-6 items-center mt-8"><a href={writerBeta} className="bg-black text-white rounded-xl px-6 py-4 font-medium">Try Writer on TestFlight →</a><a href="#plans" className="underline underline-offset-4">Writer and Writer Pro</a></div>
-      <p className="mt-4 text-sm text-[var(--bias-gray)]">For iPhone and iPad.</p>
+      <p className="mt-4 text-sm text-[var(--bias-gray)]">Designed and supported for iPhone and iPad.</p>
+      <p className="mt-2 text-sm text-[var(--bias-gray)]">Also available on Apple silicon Macs as Designed for iPad. <a href="#compatibility" className="underline underline-offset-4">Mac limitations and typing support →</a></p>
     </header>
     <WriterScreens shots={[hero]} priority />
     <section className="py-16 sm:py-24 grid md:grid-cols-3 gap-8 border-b border-gray-200">
@@ -51,6 +53,7 @@ export default function WriterPage() {
       </div>
       <p className="mt-5 text-sm leading-relaxed text-[var(--bias-gray)]">Planned U.S. launch pricing. Final prices, offers, and availability are shown by Apple. The Pro trial starts upon subscription confirmation and renews annually at the displayed price unless canceled.</p>
     </section>
+    <WriterCompatibility />
     <section className="py-16 sm:py-24 max-w-3xl"><h2 className="text-3xl font-semibold tracking-tight mb-7">A few useful details.</h2><div className="border-t border-gray-200">{faq.map(([q,a]) => <details key={q} className="border-b border-gray-200 py-5"><summary className="cursor-pointer font-medium text-lg">{q}</summary><p className="pt-4 leading-relaxed text-[var(--bias-gray)]">{a}</p></details>)}</div></section>
     <section className="text-center rounded-3xl bg-[#eaf0f7] px-6 py-14"><h2 className="text-3xl sm:text-4xl font-semibold tracking-tight">Make room for your next idea.</h2><a href={writerBeta} className="inline-block mt-7 bg-black text-white rounded-xl px-6 py-4 font-medium">Try Writer on TestFlight →</a></section>
   </div>;
