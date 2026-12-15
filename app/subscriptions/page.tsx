@@ -4,7 +4,7 @@ export const metadata: Metadata = { title: 'Purchases & Subscriptions', robots: 
 export default function Page() { return <LegalPage title='Purchases & Subscriptions'>
     <p>Study beta disclosures refer to TestFlight 1.4 (15) and its staging service. See the <a href="/study/privacy">Study TestFlight privacy policy</a>. This is not a production App Store release.</p>
     <h2>Writer and Writer Pro</h2>
-    <p>Planned U.S. launch pricing is $3.99 once for Writer and $29.99 per year for Writer Pro. Writer provides one workspace for your writing, organized with #tags, without a subscription. Pro adds separate projects and Reference Documents. Without Pro, other existing projects remain available to read, preview, print, back up, and export. Final production prices and offers require App Store confirmation.</p>
+    <p>U.S. pricing is $3.99 once for Writer and $29.99 per year for Writer Pro. Writer provides one workspace for your writing, organized with #tags, without a subscription. Pro adds separate projects and Reference Documents. Without Pro, other existing projects remain available to read, preview, print, back up, and export. Local prices and available offers are shown by Apple before purchase.</p>
     <p>The 14-day trial is an introductory offer on the annual Writer Pro subscription for eligible Apple accounts. It starts only when the user selects the offer and confirms the subscription, not automatically on installation. It renews annually at the displayed localized price unless canceled.</p>
     <h2>Study beta and planned retail offer</h2>
     <p>Study 1.4 (15) uses a staging service. The approved product offer is a one-time sample of five successful explanations and one successful AI import, followed by optional Pro AI at $3.99 per month for up to 2,000 explanations and 20 imports monthly. These are planned retail terms, not a statement of live App Store availability. Local tools remain free.</p>
@@ -21,5 +21,5 @@ export default function Page() { return <LegalPage title='Purchases & Subscripti
     <h2>Refunds</h2>
     <p>For purchases billed by Apple, request a refund at <a href="https://reportaproblem.apple.com/">reportaproblem.apple.com</a>. Apple determines eligibility under its policies and applicable law. BIAS cannot promise that Apple will approve a refund.</p>
     <h2>TestFlight and upcoming apps</h2>
-    <p>Writer 2.0 and Study are in public beta. Script is coming soon. TestFlight in-app purchases use Apple’s sandbox and do not charge real money. A sandbox trial or purchase does not establish the final retail price or entitlement. Existing real App Store subscriptions are separate. Always check which build and purchase screen you are using.</p>
+    <p>Writer 2.0 is available on the App Store. Study is in public beta. Script is coming soon. TestFlight in-app purchases use Apple’s sandbox and do not charge real money. A sandbox trial or purchase does not establish the final retail price or entitlement. Existing real App Store subscriptions are separate. Always check which build and purchase screen you are using.</p>
   </LegalPage>; }

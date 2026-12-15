@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { writerBeta, studyBeta } from "@/lib/products";
+import { writerAppStore, studyBeta } from "@/lib/products";
 import { ScriptSignup } from "@/components/ScriptSignup";
 
 export default function Home() {
@@ -12,20 +12,20 @@ export default function Home() {
       <section aria-labelledby="writer-title" className="rounded-3xl bg-[#eaf0f7] border border-[#dbe4ef] p-7 sm:p-12 my-6">
         <div className="flex flex-wrap items-center gap-4 mb-8">
           <Image src="/images/writer-icon.png" alt="" width={64} height={64} className="ring-1 ring-black rounded-2xl" />
-          <p className="text-xs font-semibold tracking-widest uppercase">Writer 2.0 · Public beta</p>
+          <p className="text-xs font-semibold tracking-widest uppercase">Writer 2.0 · Available now</p>
         </div>
         <div className="grid md:grid-cols-[1.3fr_1fr] gap-10 items-end">
           <div>
             <h2 id="writer-title" className="text-4xl sm:text-6xl font-semibold tracking-tight">From novels to notes.</h2>
-            <p className="text-lg leading-relaxed mt-5 max-w-xl">A focused writing app for iPhone and iPad. One workspace for your drafts, notes, and ideas, organized with #tags. Planned launch price: $3.99 once. No subscription needed.</p>
+            <p className="text-lg leading-relaxed mt-5 max-w-xl">A focused writing app for iPhone and iPad. One workspace for your drafts, notes, and ideas, organized with #tags. $3.99 once. No subscription needed.</p>
             <div className="flex flex-wrap items-center gap-5 mt-8">
-              <a href={writerBeta} className="rounded-xl px-6 py-3 bg-[var(--bias-black)] text-white font-medium">Try Writer 2.0 on TestFlight →</a>
+              <a href={writerAppStore} className="rounded-xl px-6 py-3 bg-[var(--bias-black)] text-white font-medium">Get Writer on the App Store →</a>
               <Link href="/writer" className="font-medium underline underline-offset-4">Explore Writer</Link>
             </div>
           </div>
           <div className="border-t md:border-t-0 md:border-l border-slate-300 pt-6 md:pt-0 md:pl-8">
             <h3 className="text-xl font-semibold">Make it Pro.</h3>
-            <p className="mt-3 leading-relaxed text-slate-700">Give each book, journal, or body of work its own project. Pro adds separate projects and Reference Documents, with planned launch pricing of $29.99 a year.</p>
+            <p className="mt-3 leading-relaxed text-slate-700">Give each book, journal, or body of work its own project. Pro adds separate projects and Reference Documents, for $29.99 a year.</p>
             <p className="mt-5 text-sm text-slate-600">Eligible accounts can choose a 14-day Pro subscription trial. Renews annually unless canceled. Final offers shown by Apple.</p>
           </div>
         </div>

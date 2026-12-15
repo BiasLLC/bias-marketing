@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Image from "next/image";
-import { writerBeta } from "@/lib/products";
+import { writerAppStore } from "@/lib/products";
 import { WriterCompatibility } from "@/components/WriterCompatibility";
 import { WriterScreens } from "@/components/WriterScreens";
 
@@ -20,10 +20,10 @@ const faq = [
 export default function WriterPage() {
   return <div className="max-w-6xl mx-auto px-6 pb-20">
     <header className="pt-16 sm:pt-24 pb-12 max-w-3xl">
-      <div className="flex items-center gap-4 mb-8"><Image src="/images/writer-icon.png" alt="" width={56} height={56} className="ring-1 ring-black rounded-xl" /><p className="text-xs font-semibold uppercase tracking-widest">BIAS Writer 2.0 · Public beta</p></div>
+      <div className="flex items-center gap-4 mb-8"><Image src="/images/writer-icon.png" alt="" width={56} height={56} className="ring-1 ring-black rounded-xl" /><p className="text-xs font-semibold uppercase tracking-widest">BIAS Writer 2.0 · Available now</p></div>
       <h1 className="text-5xl sm:text-7xl font-semibold tracking-tight leading-[1.04]">From novels<br />to notes.</h1>
       <p className="text-xl sm:text-2xl leading-relaxed mt-7 max-w-xl text-[var(--bias-gray)]">One workspace for your drafts, notes, and ideas. Organize with <span className="text-blue-600">#tags</span>. Keep writing.</p>
-      <div className="flex flex-wrap gap-6 items-center mt-8"><a href={writerBeta} className="bg-black text-white rounded-xl px-6 py-4 font-medium">Try Writer on TestFlight →</a><a href="#plans" className="underline underline-offset-4">Writer and Writer Pro</a></div>
+      <div className="flex flex-wrap gap-6 items-center mt-8"><a href={writerAppStore} className="bg-black text-white rounded-xl px-6 py-4 font-medium">Get Writer on the App Store →</a><a href="#plans" className="underline underline-offset-4">Writer and Writer Pro</a></div>
       <p className="mt-4 text-sm text-[var(--bias-gray)]">Designed and supported for iPhone and iPad.</p>
       <p className="mt-2 text-sm text-[var(--bias-gray)]">Also available on Apple silicon Macs as Designed for iPad. <a href="#compatibility" className="underline underline-offset-4">Mac limitations and typing support →</a></p>
     </header>
@@ -51,10 +51,10 @@ export default function WriterPage() {
         <div className="rounded-2xl border border-gray-200 p-7 sm:p-9"><h3 className="text-2xl font-semibold">Writer</h3><p className="text-3xl font-semibold mt-4">$3.99 <span className="text-base font-normal text-[var(--bias-gray)]">once</span></p><p className="mt-5 leading-relaxed text-[var(--bias-gray)]">One workspace for your drafts, notes, and ideas. Organize with #tags. No subscription needed.</p></div>
         <div className="rounded-2xl border border-[#dbe4ef] bg-[#eaf0f7] p-7 sm:p-9"><h3 className="text-2xl font-semibold">Writer Pro</h3><p className="text-3xl font-semibold mt-4">$29.99 <span className="text-base font-normal text-[var(--bias-gray)]">a year</span></p><p className="mt-5 leading-relaxed text-slate-700">Separate projects and Reference Documents. Eligible Apple accounts can choose a 14-day Pro subscription trial.</p></div>
       </div>
-      <p className="mt-5 text-sm leading-relaxed text-[var(--bias-gray)]">Planned U.S. launch pricing. Final prices, offers, and availability are shown by Apple. The Pro trial starts upon subscription confirmation and renews annually at the displayed price unless canceled.</p>
+      <p className="mt-5 text-sm leading-relaxed text-[var(--bias-gray)]">U.S. pricing. Final prices, offers, and availability are shown by Apple. The Pro trial starts upon subscription confirmation and renews annually at the displayed price unless canceled.</p>
     </section>
     <WriterCompatibility />
     <section className="py-16 sm:py-24 max-w-3xl"><h2 className="text-3xl font-semibold tracking-tight mb-7">A few useful details.</h2><div className="border-t border-gray-200">{faq.map(([q,a]) => <details key={q} className="border-b border-gray-200 py-5"><summary className="cursor-pointer font-medium text-lg">{q}</summary><p className="pt-4 leading-relaxed text-[var(--bias-gray)]">{a}</p></details>)}</div></section>
-    <section className="text-center rounded-3xl bg-[#eaf0f7] px-6 py-14"><h2 className="text-3xl sm:text-4xl font-semibold tracking-tight">Make room for your next idea.</h2><a href={writerBeta} className="inline-block mt-7 bg-black text-white rounded-xl px-6 py-4 font-medium">Try Writer on TestFlight →</a></section>
+    <section className="text-center rounded-3xl bg-[#eaf0f7] px-6 py-14"><h2 className="text-3xl sm:text-4xl font-semibold tracking-tight">Make room for your next idea.</h2><a href={writerAppStore} className="inline-block mt-7 bg-black text-white rounded-xl px-6 py-4 font-medium">Get Writer on the App Store →</a></section>
   </div>;
 }

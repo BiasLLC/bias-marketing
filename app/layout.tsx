@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     template: "%s | BIAS",
   },
   description:
-    "Writing and study apps for Apple devices. Writer 2.0 and Study are in public beta. Script is coming soon for iPad and Mac.",
+    "Writing and study apps for Apple devices. Writer 2.0 is available on the App Store. Study is in public beta. Script is coming soon for iPad and Mac.",
   openGraph: {
     title: "BIAS Apps — Get it Write.",
     description: "Writer, Study, and Script. Get it Write.",
